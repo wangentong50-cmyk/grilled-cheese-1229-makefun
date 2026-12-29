@@ -2,7 +2,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const recipe: string =
-  "Butter the outside of two thick sourdough slices edge to edge, layer sharp cheddar with a whisper of Dijon between them, then toast low and slow in a dry pan, pressing gently, until both sides are deep golden and the cheese pulls away in long, unbroken strings.";
+  "Butter two thick sourdough slices edge to edge, layer sharp cheddar with a whisper of Dijon, and toast low and slow in a dry pan until deep golden and the cheese pulls in long strings.";
 
 function assertOneLine(text: string): string {
   const trimmed = text.trim();
